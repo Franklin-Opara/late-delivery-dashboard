@@ -1,0 +1,372 @@
+
+/* =========================================
+   1. GLOBAL STYLES
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f3f6fb;
+    color: #17243a;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.dashboard {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 36px 5%;
+}
+
+
+/* =========================================
+   2. DASHBOARD HEADER
+========================================= */
+
+.dashboard-header {
+    background: linear-gradient(120deg, #10233f, #173d65);
+    color: #ffffff;
+    padding: 42px 46px;
+    border-radius: 16px;
+    margin-bottom: 28px;
+    box-shadow: 0 8px 24px rgba(16, 35, 63, 0.12);
+}
+
+.eyebrow {
+    color: #6ed6cf;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 0 0 14px;
+}
+
+.dashboard-header h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    line-height: 1.2;
+    margin: 0 0 12px;
+    font-weight: 750;
+    letter-spacing: -1px;
+}
+
+.subtitle {
+    color: #c4d3e5;
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: 0;
+}
+
+
+/* =========================================
+   3. FILTER PANEL
+========================================= */
+
+.filter-panel {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    background: #ffffff;
+    padding: 24px;
+    border: 1px solid #e4eaf2;
+    border-radius: 14px;
+    margin-bottom: 26px;
+    box-shadow: 0 3px 12px rgba(22, 40, 70, 0.035);
+}
+
+.filter-control label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #34445d;
+    margin-bottom: 10px;
+}
+
+/* Dash dropdown styling */
+
+.Select-control {
+    border: 1px solid #dce4ee !important;
+    border-radius: 8px !important;
+    min-height: 42px;
+}
+
+.Select-control:hover {
+    border-color: #3979c9 !important;
+}
+
+.Select-placeholder,
+.Select-value-label {
+    line-height: 40px !important;
+    font-size: 13px;
+}
+
+.Select-menu-outer {
+    border: 1px solid #dce4ee !important;
+    border-radius: 8px !important;
+    overflow: hidden;
+    z-index: 1000;
+}
+
+.VirtualizedSelectOption {
+    font-size: 13px;
+    padding: 9px 12px;
+}
+
+.Select-option.is-focused {
+    background: #eaf2fc !important;
+    color: #173d65 !important;
+}
+
+.Select--multi .Select-value {
+    background: #eaf2fc !important;
+    border: 1px solid #c9def7 !important;
+    border-radius: 5px !important;
+    color: #245b98 !important;
+}
+
+
+/* =========================================
+   4. KPI CARDS
+========================================= */
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 42px;
+}
+
+.kpi-card {
+    background: #ffffff;
+    border: 1px solid #e4eaf2;
+    border-radius: 13px;
+    padding: 23px 24px;
+    min-height: 125px;
+    box-shadow: 0 3px 12px rgba(22, 40, 70, 0.035);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.kpi-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: #3478c7;
+}
+
+.kpi-card:nth-child(2)::before {
+    background: #17a99a;
+}
+
+.kpi-card:nth-child(3)::before {
+    background: #e2a443;
+}
+
+.kpi-card:nth-child(4)::before {
+    background: #6579bd;
+}
+
+.kpi-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(22, 40, 70, 0.08);
+}
+
+.kpi-title {
+    color: #718096;
+    font-size: 12px;
+    font-weight: 650;
+    line-height: 1.5;
+    margin: 0 0 13px;
+}
+
+.kpi-value {
+    color: #172f50;
+    font-size: clamp(23px, 2.5vw, 30px);
+    font-weight: 750;
+    letter-spacing: -0.7px;
+    margin: 0;
+}
+
+
+/* =========================================
+   5. RESEARCH QUESTION SECTIONS
+========================================= */
+
+.section-heading {
+    margin: 44px 0 20px;
+    padding-left: 17px;
+    border-left: 4px solid #3478c7;
+}
+
+.section-heading h2 {
+    font-size: 21px;
+    color: #172f50;
+    margin: 0 0 7px;
+    font-weight: 750;
+}
+
+.section-heading p {
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* =========================================
+   6. CHART CARDS
+========================================= */
+
+.chart-card {
+    background: #ffffff;
+    border: 1px solid #e4eaf2;
+    border-radius: 13px;
+    padding: 23px 24px 12px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 12px rgba(22, 40, 70, 0.035);
+    min-width: 0;
+}
+
+.chart-title {
+    color: #243954;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin: 0 0 5px;
+}
+
+.chart-description {
+    color: #8491a3;
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 0 0 10px;
+}
+
+.chart-card .dash-graph {
+    width: 100%;
+}
+
+.chart-card .js-plotly-plot {
+    width: 100%;
+}
+
+
+/* Two-column chart layout */
+
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: start;
+}
+
+.chart-grid .chart-card {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   7. FOOTER
+========================================= */
+
+.dashboard-footer {
+    border-top: 1px solid #dfe6ef;
+    color: #8a96a7;
+    font-size: 12px;
+    text-align: center;
+    padding: 26px 10px;
+    margin-top: 50px;
+}
+
+
+/* =========================================
+   8. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .dashboard {
+        padding: 25px 3%;
+    }
+
+    .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .chart-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .dashboard {
+        padding: 16px 12px;
+    }
+
+    .dashboard-header {
+        padding: 29px 23px;
+        border-radius: 12px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 28px;
+    }
+
+    .subtitle {
+        font-size: 13px;
+    }
+
+    .filter-panel {
+        grid-template-columns: 1fr;
+        padding: 17px;
+        gap: 17px;
+    }
+
+    .kpi-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 11px;
+        margin-bottom: 32px;
+    }
+
+    .kpi-card {
+        padding: 17px 15px;
+        min-height: 112px;
+    }
+
+    .kpi-title {
+        font-size: 11px;
+    }
+
+    .kpi-value {
+        font-size: 22px;
+    }
+
+    .section-heading {
+        margin-top: 34px;
+    }
+
+    .section-heading h2 {
+        font-size: 18px;
+    }
+
+    .chart-card {
+        padding: 17px 12px 8px;
+    }
+
+    .chart-title {
+        font-size: 14px;
+    }
+
+    .chart-description {
+        font-size: 11px;
+    }
+}
